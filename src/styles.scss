@@ -66,6 +66,21 @@ mode from @SlRvb, which fall under the same license (MIT license, @kometenstaub 
 	}
 }
 
+body:not(.is-mobile) .modal.mod-sync-history.diff {
+	.sync-history-list-container {
+		flex: 0 1 clamp(11em, 16%, 20em);
+		overflow: auto;
+	}
+
+	.sync-history-list-item-header {
+		overflow-wrap: anywhere;
+	}
+
+	.sync-history-content-container {
+		min-width: 0;
+	}
+}
+
 /* needed for iOS */
 .is-ios.is-mobile {
 	.diff {
